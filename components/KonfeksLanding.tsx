@@ -66,7 +66,7 @@ const COPY = {
     whyH2: "Why brands choose Konfeks",
     why: [
       { t: "One partner, multiple hubs", d: "TR for speed & all categories; UZ for cotton; CN for polyester activewear — one team." },
-      { t: "Design-savvy", d: "Trend-appropriate ideas that respect your brand DNA." },
+      { t: "Design-savvy", d: "Trend-appropriate ideas that respect your brand DNA. We build our own label, ", dLink: "MSSNG Pieces", dEnd: ", so we know your side of the table." },
       { t: "Transparent pricing", d: "Clear costings, flexible MOQs, long-term partnerships." },
       { t: "Compliance & quality", d: "Audited partners, consistent fabrics, disciplined inline checks." },
       { t: "Scalable capacity", d: "35k+ monthly today, expandable on demand." },
@@ -133,7 +133,7 @@ const COPY = {
     whyH2: "Por qué nos eligen las marcas",
     why: [
       { t: "Un socio, múltiples centros", d: "TR para todas las categorías y giros rápidos; UZ para algodón; CN para activewear de poliéster — un solo equipo." },
-      { t: "Orientados al diseño", d: "Ideas acordes a la tendencia y a tu ADN de marca." },
+      { t: "Orientados al diseño", d: "Ideas acordes a la tendencia y a tu ADN de marca. Creamos nuestra propia marca, ", dLink: "MSSNG Pieces", dEnd: ", así que conocemos tu lado de la mesa." },
       { t: "Precios transparentes", d: "Costes claros, MOQs flexibles, relaciones a largo plazo." },
       { t: "Cumplimiento y calidad", d: "Socios auditados, tejidos consistentes, controles disciplinados." },
       { t: "Capacidad escalable", d: "35k+ al mes hoy, ampliable bajo demanda." },
@@ -200,7 +200,7 @@ const COPY = {
     whyH2: "Warum Marken Konfeks wählen",
     why: [
       { t: "Ein Partner, mehrere Standorte", d: "TR für alle Kategorien & schnellste Durchläufe; UZ für Baumwolle; CN für polyesterbasierte Activewear — ein Team." },
-      { t: "Designkompetenz", d: "Trendgerechte Ideen, die eure Marken-DNA respektieren." },
+      { t: "Designkompetenz", d: "Trendgerechte Ideen, die eure Marken-DNA respektieren. Wir bauen eine eigene Marke auf, ", dLink: "MSSNG Pieces", dEnd: ", und kennen daher eure Seite des Tisches." },
       { t: "Transparente Preise", d: "Klare Kalkulationen, flexible MOQs, langfristige Partnerschaften." },
       { t: "Compliance & Qualität", d: "Auditierte Partner, konsistente Stoffe, disziplinierte Inline-Checks." },
       { t: "Skalierbare Kapazität", d: "Heute 35k+ monatlich, bedarfsgerecht erweiterbar." },
@@ -444,7 +444,11 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
             {t.why.map((i:any) => (
               <div key={i.t} className="p-6 rounded-2xl bg-white ring-1 ring-slate-900/5 shadow-sm">
                 <h3 className="font-semibold">{i.t}</h3>
-                <p className="mt-2 text-sm text-slate-600">{i.d}</p>
+                <p className="mt-2 text-sm text-slate-600">
+                  {i.d}
+                  {i.dLink && <a href={MSSNG_URL} target="_blank" rel="noopener" className="underline decoration-slate-300 underline-offset-2 hover:text-slate-900">{i.dLink}</a>}
+                  {i.dEnd}
+                </p>
               </div>
             ))}
           </div>
