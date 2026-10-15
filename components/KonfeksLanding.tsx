@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 
 const LINKEDIN_URL = "https://www.linkedin.com/company/konfeks-textile/";
+const MSSNG_URL = "https://mssng-pieces.com";
 const DECK_LINK = "mailto:info@konfeks.net?subject=Request%20company%20presentation&body=Please%20send%20the%20latest%20company%20deck.";
 const FORMSPREE_ID = process.env.NEXT_PUBLIC_FORMSPREE_ID as string | undefined;
 
@@ -490,6 +491,7 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
               <a href="mailto:info@konfeks.net" className="hover:underline">{t.footer.email}</a>
               <a href="/kvkk" className="hover:underline">KVKK</a>
               <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="hover:underline">{t.footer.linkedin}</a>
+              <a href={MSSNG_URL} target="_blank" rel="noopener" className="hover:underline">MSSNG Pieces</a>
             </div>
           </div>
         </div>
