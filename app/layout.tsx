@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: 'Global textile manufacturing partner – Hubs in TR • UZ • CN.',
   alternates: {
     languages: {
-      'en': 'https://www.konfeks.net/en',
+      'en': 'https://www.konfeks.net/',
       'es': 'https://www.konfeks.net/es',
       'de': 'https://www.konfeks.net/de',
       'x-default': 'https://www.konfeks.net/',
