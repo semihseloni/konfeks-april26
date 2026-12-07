@@ -105,6 +105,7 @@ export default function InSeasonApparelSourcing() {
       </main>
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl flex-wrap gap-x-6 gap-y-2 px-5 py-6 text-sm text-slate-700 sm:px-8">
+          <Link href="/apparel-sourcing-turkey-uzbekistan" className="underline underline-offset-4">Compare sourcing in Turkey and Uzbekistan</Link>
           <Link href="/#capabilities" className="underline underline-offset-4">Konfeks manufacturing capabilities</Link>
           <a href="mailto:info@konfeks.net" className="underline underline-offset-4">info@konfeks.net</a>
         </div>

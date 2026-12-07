@@ -2,3 +2,107 @@
 @tailwind components;
 @tailwind utilities;
 html,body{height:100%}
+
+.konfeks-hero-media {
+  aspect-ratio: 5 / 4;
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .konfeks-hero-media { aspect-ratio: 16 / 9; }
+}
+
+@media (min-width: 1024px) {
+  .konfeks-hero-media { aspect-ratio: 6 / 5; }
+}
+
+.konfeks-hero-shade {
+  background: linear-gradient(0deg, rgb(10 17 18 / 0.78), transparent 36%);
+}
+
+.konfeks-hero-curtain {
+  position: absolute;
+  pointer-events: none;
+}
+
+.konfeks-hero-curtain-top {
+  inset: 0 0 auto;
+  height: 24%;
+  background: linear-gradient(180deg, rgb(15 25 26 / 0.8), rgb(15 25 26 / 0.44) 48%, transparent);
+}
+
+.konfeks-hero-curtain-side {
+  inset: 0 0 0 auto;
+  width: 23%;
+  background: linear-gradient(270deg, rgb(15 25 26 / 0.66), transparent);
+}
+
+/* Progressive enhancement: the textile remains visible without scroll animation. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .konfeks-hero-curtain-top {
+      animation: konfeks-curtain-lift linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 360px;
+    }
+    .konfeks-hero-curtain-side {
+      animation: konfeks-curtain-open linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 360px;
+    }
+  }
+}
+
+@keyframes konfeks-curtain-lift {
+  to { transform: translateY(-100%); opacity: 0.13; }
+}
+
+@keyframes konfeks-curtain-open {
+  to { transform: translateX(100%); opacity: 0.13; }
+}
+
+.konfeks-hero-sample {
+  position: absolute;
+  inset: 9% 6% 19% auto;
+  width: 35%;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  box-shadow: 0 12px 35px rgb(0 0 0 / 0.28);
+  background: #d8d4ce;
+}
+
+.konfeks-hero-sample-label {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1rem 0.45rem 0.42rem;
+  background: linear-gradient(transparent, rgb(14 20 21 / 0.9));
+  color: white;
+  font-size: clamp(0.43rem, 1.1vw, 0.56rem);
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .konfeks-hero-sample {
+      animation: konfeks-reveal-sample linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 280px;
+    }
+  }
+}
+
+@keyframes konfeks-reveal-sample {
+  from { clip-path: inset(0 0 48% 0 round 0.8rem); transform: translateY(14px); }
+  to { clip-path: inset(0 0 0 0 round 0.8rem); transform: translateY(0); }
+}
+
+/* Keep jump-link headings below the sticky nav and the two-line mobile NEXT strip. */
+html { scroll-padding-top: 9rem; }
+@media (min-width: 640px) {
+  html { scroll-padding-top: 7.75rem; }
+}
+.konfeks-mobile-menu > summary::-webkit-details-marker { display: none; }
+.konfeks-mobile-menu-panel { width: min(18rem, calc(100vw - 2rem)); }

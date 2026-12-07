@@ -1,6 +1,8 @@
 
 "use client";
 import React, { useEffect, useState } from "react";
+import Image from "next/image";
+import { localePaths } from "@/lib/site-locales";
 
 const LINKEDIN_URL = "https://www.linkedin.com/company/konfeks-textile/";
 const MSSNG_URL = "https://mssng-pieces.com";
@@ -259,23 +261,16 @@ function Badge({ children }: any) {
 }
 
 export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: Lang }) {
-  const [lang, setLang] = useState<Lang>(initialLang);
-  const [menuOpen, setMenuOpen] = useState(false);
+  const lang = initialLang;
 
   // Contact form state
   const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
   const [sending, setSending] = useState(false);
   const [result, setResult] = useState<null | "ok" | "err">(null);
 
-  // Auto-detect language (EN/ES/DE) with localStorage remember
   useEffect(() => {
-    try {
-      const saved = typeof window !== "undefined" ? (localStorage.getItem("konfeks_lang") as Lang | null) : null;
-      const sys = typeof navigator !== "undefined" ? (navigator.language || (navigator.languages && navigator.languages[0]) || "en") : "en";
-      const guess = (sys.toLowerCase().startsWith("es") ? "es" : sys.toLowerCase().startsWith("de") ? "de" : "en") as Lang;
-      setLang(saved || guess || initialLang);
-    } catch {}
-  }, [initialLang]);
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   const t = COPY[lang];
   const nav: NavItem[] = [
@@ -316,34 +311,49 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white text-slate-900">
+    <div lang={lang} className="min-h-screen bg-gradient-to-b from-slate-50 to-white text-slate-900">
       {/* NAVBAR */}
       <header className="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/90 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 items-center justify-between">
             <LogoMark />
-            <nav className="hidden md:flex items-center gap-8">
+            <nav className="hidden lg:flex items-center gap-4 xl:gap-8">
               {nav.map((n) => <AnchorLink key={n.id} to={n.id}>{n.label}</AnchorLink>)}
               <a href="#contact" className="ml-2 inline-flex items-center rounded-2xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white shadow-sm hover:shadow-md">{t.ctaStart}</a>
             </nav>
-            <div className="flex items-center gap-2">
-              <select aria-label="Language" value={lang} onChange={(e)=>{ const v = e.target.value as Lang; setLang(v); try{localStorage.setItem('konfeks_lang', v);}catch{}}} className="text-sm border rounded-xl px-2 py-1">
+            <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+              <select aria-label="Language" value={lang} onChange={(e) => window.location.assign(localePaths[e.target.value as Lang])} className="text-sm border rounded-xl px-2 py-1">
                 <option value="en">EN</option>
                 <option value="es">ES</option>
                 <option value="de">DE</option>
               </select>
-              <button className="md:hidden inline-flex items-center justify-center rounded-xl border p-2" aria-label="Open menu" onClick={()=>setMenuOpen((s)=>!s)}>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-              </button>
+              <details className="konfeks-mobile-menu relative lg:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-center rounded-xl border p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-800" aria-label={lang === "de" ? "Menü" : lang === "es" ? "Menú" : "Menu"}>
+                  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+                </summary>
+                <nav className="konfeks-mobile-menu-panel absolute right-0 top-full z-50 mt-2 grid gap-1 rounded-2xl border border-slate-200 bg-white p-3 text-sm shadow-xl">
+                  {nav.map((n) => <a key={n.id} onClick={(e) => e.currentTarget.closest("details")?.removeAttribute("open")} href={`#${n.id}`} className="rounded-lg px-3 py-2 hover:bg-slate-50">{n.label}</a>)}
+                  <a href="#contact" onClick={(e) => e.currentTarget.closest("details")?.removeAttribute("open")} className="mt-1 rounded-xl bg-slate-900 px-3 py-2 text-center font-semibold text-white">{t.ctaStart}</a>
+                </nav>
+              </details>
             </div>
           </div>
-          {menuOpen && (
-            <div className="md:hidden pb-4 grid gap-3">
-              {nav.map((n) => <a key={n.id} onClick={()=>setMenuOpen(false)} href={`#${n.id}`} className="px-2 py-2 rounded-xl hover:bg-slate-50">{n.label}</a>)}
-              <a href="#contact" onClick={()=>setMenuOpen(false)} className="inline-flex items-center rounded-2xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white">{t.ctaStart}</a>
-            </div>
-          )}
         </div>
+        <a
+          href="/in-season-apparel-sourcing-turkey"
+          hrefLang="en"
+          className="group block border-t border-emerald-900/10 bg-emerald-50 text-emerald-950 transition-colors hover:bg-emerald-100 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-emerald-800"
+        >
+          <span className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-2.5 sm:gap-4 sm:px-6 lg:px-8">
+            <span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-0.5 text-sm leading-snug">
+              <span className="shrink-0 font-bold">Konfeks NEXT</span>
+              <span>{lang === "de" ? "Kollektionslücken mit verfügbaren Stoffen schließen." : lang === "es" ? "Completa tu colección con tejidos en stock." : "Fill collection gaps with fabrics already in stock."}</span>
+            </span>
+            <span className="shrink-0 whitespace-nowrap rounded-full bg-emerald-900 px-2.5 py-1.5 text-xs font-semibold text-white group-hover:bg-emerald-800 sm:px-3.5">
+              {lang === "de" ? "So geht's" : lang === "es" ? "Ver cómo" : "See how"} <span aria-hidden="true">→</span>
+            </span>
+          </span>
+        </a>
       </header>
 
       {/* HERO */}
@@ -362,16 +372,34 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
               </div>
               <div className="mt-8 flex flex-wrap gap-2">{t.tags.map((x:string)=> <Badge key={x}>{x}</Badge>)}</div>
             </div>
-            <div className="lg:pl-8">
-              <div className="relative">
-                <div className="absolute -inset-4 -z-10 bg-gradient-to-tr from-slate-200/60 to-white rounded-3xl blur-0"/>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="aspect-[4/5] rounded-2xl bg-[url('https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"/>
-                  <div className="aspect-[4/5] rounded-2xl bg-[url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center"/>
-                  <div className="col-span-2 aspect-[16/9] rounded-2xl bg-[url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1600&auto=format&fit=crop')] bg-cover bg-center"/>
-                </div>
+            <figure className="konfeks-hero-media relative isolate m-0 min-w-0 overflow-hidden rounded-[1.5rem] bg-[#242d2c] ring-1 ring-black/10 lg:rounded-[2rem]">
+              <Image
+                src="/images/konfeks-textile-study.webp"
+                alt={lang === "de" ? "Detailaufnahme geschichteter Stoffe mit unterschiedlichen Oberflächen" : lang === "es" ? "Detalle de tejidos superpuestos con distintas texturas" : "Close-up of layered fabrics with contrasting textures"}
+                fill
+                priority
+                sizes="(min-width: 1280px) 600px, (min-width: 1024px) 46vw, 95vw"
+                className="object-cover object-center"
+              />
+              <div className="konfeks-hero-sample">
+                <Image
+                  src="/images/konfeks-zip-hoodie.webp"
+                  alt={lang === "de" ? "Schwarzer Kapuzenpullover mit Reißverschluss und Kontrastnähten" : lang === "es" ? "Sudadera negra con cremallera y pespuntes en contraste" : "Black zip hoodie with contrast stitching, from Konfeks’ own label MSSNG Pieces"}
+                  fill
+                  sizes="(min-width: 1024px) 245px, 40vw"
+                  className="object-cover object-[48%_36%]"
+                />
+                <span className="konfeks-hero-sample-label">{lang === "de" ? "Modellbeispiel" : lang === "es" ? "Ejemplo de prenda" : "Garment study"}</span>
               </div>
-            </div>
+              <div className="konfeks-hero-shade pointer-events-none absolute inset-0" aria-hidden="true" />
+              <div className="konfeks-hero-curtain konfeks-hero-curtain-top" aria-hidden="true" />
+              <div className="konfeks-hero-curtain konfeks-hero-curtain-side" aria-hidden="true" />
+              <figcaption className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-4 px-5 pb-5 pt-12 text-[10px] font-semibold uppercase tracking-[0.19em] text-white sm:px-7 sm:pb-6">
+                <span>{lang === "de" ? "Materialstudie" : lang === "es" ? "Estudio de materiales" : "Material study"}</span>
+                <span aria-hidden="true" className="h-px flex-1 bg-white/35" />
+                <span>Konfeks</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </Section>
@@ -412,6 +440,9 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
               </div>
             ))}
           </div>
+          <a href="/apparel-sourcing-turkey-uzbekistan" hrefLang="en" className="mt-6 inline-block font-semibold text-slate-800 underline underline-offset-4">
+            {lang === "de" ? "Beschaffung in der Türkei und Usbekistan vergleichen (EN)" : lang === "es" ? "Compara la producción en Turquía y Uzbekistán (EN)" : "Compare apparel sourcing in Turkey and Uzbekistan"}
+          </a>
         </div>
       </Section>
 
@@ -437,6 +468,17 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
               <ul className="mt-4 grid sm:grid-cols-2 gap-4 text-sm text-slate-700">
                 {t.capabilities.map((cap:string)=> <li key={cap} className="p-4 rounded-xl ring-1 ring-slate-200 bg-white">{cap}</li>)}
               </ul>
+              <figure className="mt-6">
+                <div className="relative aspect-[2/1] overflow-hidden rounded-2xl bg-stone-200">
+                  <Image
+                    src="/images/konfeks-sampling-process.webp"
+                    alt={lang === "de" ? "Stoff, Schnittmuster und Schere auf einem Arbeitstisch" : lang === "es" ? "Tejido, patrón y tijeras sobre una mesa de trabajo" : "Fabric, a paper pattern and shears on a sampling workbench"}
+                    fill
+                    sizes="(min-width: 1280px) 670px, (min-width: 1024px) 55vw, 95vw"
+                    className="object-cover object-center"
+                  />
+                </div>
+              </figure>
             </div>
             <div className="lg:col-span-5">
               <div className="p-6 rounded-2xl bg-slate-900 text-white shadow-sm">
