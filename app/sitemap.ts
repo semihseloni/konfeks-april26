@@ -14,5 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/es`, lastModified, alternates: { languages } },
     { url: `${BASE}/de`, lastModified, alternates: { languages } },
     { url: `${BASE}/kvkk`, lastModified },
+    { url: `${BASE}/in-season-apparel-sourcing-turkey` },
   ]
 }

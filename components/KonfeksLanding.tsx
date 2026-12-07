@@ -415,6 +415,19 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
         </div>
       </Section>
 
+      <Section id="konfeks-next" className="border-y border-slate-200 bg-white py-12">
+        <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-widest text-emerald-800">Konfeks NEXT</p>
+            <h2 className="mt-2 text-2xl font-bold tracking-tight">{lang === "de" ? "Modebeschaffung während der Saison" : lang === "es" ? "Sourcing de moda en plena temporada" : "In-season apparel sourcing in Turkey"}</h2>
+            <p className="mt-2 max-w-2xl text-slate-600">{lang === "de" ? "Kollektionslücken mit verfügbaren Stoffen und einem abgestimmten Lieferplan schließen." : lang === "es" ? "Completa tu colección con tejidos en stock y un calendario de entrega confirmado." : "Fill a gap in your range with available fabrics and a delivery plan agreed before you commit."}</p>
+          </div>
+          <a href="/in-season-apparel-sourcing-turkey" hrefLang="en" className="shrink-0 self-start rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-700 md:self-auto">
+            {lang === "de" ? "Mehr zu Konfeks NEXT (EN)" : lang === "es" ? "Conoce Konfeks NEXT (EN)" : "Explore Konfeks NEXT"}
+          </a>
+        </div>
+      </Section>
+
       {/* CAPABILITIES */}
       <Section id="capabilities" className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
