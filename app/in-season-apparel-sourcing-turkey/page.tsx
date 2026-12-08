@@ -37,8 +37,8 @@ const questions = [
     text: 'As a starting point, typical Türkiye programmes are around 500–700 pieces per style and 6–8 weeks in bulk. Those figures are indicative, not a promise. For in-season briefs, we confirm the actual minimums by style and colour, available fabric, production capacity and the dispatch date before you commit.',
   },
   {
-    title: 'What if we need more volume?',
-    text: 'Türkiye is our first option when speed matters. If the deadline allows and volume is the priority, we can also discuss a separate cotton programme in Uzbekistan.',
+    title: 'What if we need a different production setup?',
+    text: <>Türkiye is our first choice for fast in-season orders. If your brief calls for a different fabric, order size or production setup, we can look at other facilities in our production network. For example, we can discuss <Link href="/apparel-sourcing-turkey-uzbekistan" className="underline underline-offset-4">larger cotton jersey runs in Uzbekistan</Link>.</>,
   },
 ]
 
@@ -105,7 +105,7 @@ export default function InSeasonApparelSourcing() {
       </main>
       <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl flex-wrap gap-x-6 gap-y-2 px-5 py-6 text-sm text-slate-700 sm:px-8">
-          <Link href="/apparel-sourcing-turkey-uzbekistan" className="underline underline-offset-4">Compare sourcing in Turkey and Uzbekistan</Link>
+          <a href={inquiry} className="underline underline-offset-4">Discuss production in Türkiye or elsewhere in our network</a>
           <Link href="/#capabilities" className="underline underline-offset-4">Konfeks manufacturing capabilities</Link>
           <a href="mailto:info@konfeks.net" className="underline underline-offset-4">info@konfeks.net</a>
         </div>
