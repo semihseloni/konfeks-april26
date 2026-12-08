@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const url = 'https://www.konfeks.net/in-season-apparel-sourcing-turkey'
 const title = 'In-Season Apparel Sourcing in Turkey | Konfeks NEXT'
-const description = 'Close a collection gap with Konfeks NEXT. Stock-backed fabric sourcing in Türkiye for UK and EU buying teams, with a defined route from brief to delivery.'
+const description = 'Close a collection gap with Konfeks NEXT. Stock-backed fabric sourcing in Türkiye for apparel buying and sourcing teams, with a defined route from brief to delivery.'
 
 export const metadata: Metadata = {
   title,
@@ -67,7 +67,7 @@ export default function InSeasonApparelSourcing() {
       <main>
         <section className="bg-slate-900 text-white">
           <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-emerald-300">Konfeks NEXT · For UK &amp; EU buying teams</p>
+            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-emerald-300">Konfeks NEXT · For apparel buying and sourcing teams</p>
             <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">In-season apparel sourcing in Turkey</h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-200">A style is selling faster than planned, or there’s a gap in the range your next collection won’t fill in time. Konfeks NEXT helps your buying and sourcing teams turn that brief into a stock-backed production plan.</p>
             <a href={inquiry} className="mt-8 inline-flex rounded-full bg-emerald-300 px-5 py-3 font-semibold text-slate-900 hover:bg-emerald-200">Send us your brief</a>
