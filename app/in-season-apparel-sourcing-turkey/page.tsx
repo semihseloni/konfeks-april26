@@ -38,7 +38,7 @@ const questions = [
   },
   {
     title: 'What if we need a different production setup?',
-    text: <>Türkiye is our first choice for fast in-season orders. If your brief calls for a different fabric, order size or production setup, we can look at other facilities in our production network. For example, we can discuss <Link href="/apparel-sourcing-turkey-uzbekistan" className="underline underline-offset-4">larger cotton jersey runs in Uzbekistan</Link>.</>,
+    text: 'Türkiye is our first choice for fast in-season orders. If your brief calls for a different fabric, order size or production setup, we can look at other facilities in our production network.',
   },
 ]
 
