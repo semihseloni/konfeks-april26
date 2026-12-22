@@ -10,5 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE_URL + '/kvkk', lastModified: new Date('2026-10-18') },
     { url: BASE_URL + '/in-season-apparel-sourcing-turkey' },
     { url: BASE_URL + '/apparel-sourcing-turkey-uzbekistan' },
+    { url: BASE_URL + '/semih-seloni' },
+    { url: BASE_URL + '/semih-seloni/tr' },
   ]
 }

@@ -551,6 +551,7 @@ export default function KonfeksLanding({ initialLang = "en" }: { initialLang?: L
               <a href="/kvkk" className="hover:underline">KVKK</a>
               <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="hover:underline">{t.footer.linkedin}</a>
               <a href={MSSNG_URL} target="_blank" rel="noopener" className="hover:underline">MSSNG Pieces</a>
+              <a href="/semih-seloni" className="hover:underline">Semih Seloni</a>
             </div>
           </div>
         </div>
