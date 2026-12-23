@@ -172,7 +172,7 @@ export default function SemihPage({ lang }: { lang: Lang }) {
                 <h3>{x.n}</h3>
                 <div className="k">{x.k}</div>
                 <p>{x.d}</p>
-                <a href={x.u} rel="me">{x.t} →</a>
+                <a href={x.u} target="_blank" rel="me noopener">{x.t} →</a>
               </div>
             ))}
           </div>
