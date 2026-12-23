@@ -1,12 +1,12 @@
 const BASE = 'https://www.konfeks.net'
-const ID = BASE + '/semih-seloni/#semih'
+const ID = BASE + '/semihseloni#semih'
 
 type Lang = 'en' | 'tr'
 
 const copy = {
   en: {
-    path: '/semih-seloni/',
-    alt: { label: 'Türkçe', href: '/semih-seloni/tr/', lang: 'tr' },
+    path: '/semihseloni',
+    alt: { label: 'Türkçe', href: '/semihseloni/tr', lang: 'tr' },
     desc: 'Semih Seloni is an Istanbul-based founder and consultant. He owns Konfeks, an apparel manufacturer and exporter with about 27 years of history, and builds clothing brands including MSSNG Pieces and Cherry Pick.',
     eyebrow: 'Istanbul',
     lead: 'Apparel manufacturer and brand builder. I run a manufacturing and export business across four sourcing origins, and I build clothing brands, for others and for myself.',
@@ -33,8 +33,8 @@ const copy = {
     contact: 'For production, brand building, consulting or partnerships, contact me at',
   },
   tr: {
-    path: '/semih-seloni/tr/',
-    alt: { label: 'English', href: '/semih-seloni/', lang: 'en' },
+    path: '/semihseloni/tr',
+    alt: { label: 'English', href: '/semihseloni', lang: 'en' },
     desc: "Semih Seloni, İstanbul merkezli girişimci ve danışman. Yaklaşık 27 yıllık hazır giyim üreticisi ve ihracatçısı Konfeks'in sahibi. MSSNG Pieces ve Cherry Pick ile giyim markaları kuruyor.",
     eyebrow: 'İstanbul',
     lead: 'Hazır giyim üreticisi ve marka kurucusuyum. Dört ülkede üretim yaptırıp ihraç ediyorum. Hem müşterilerim için hem de kendim için giyim markaları kuruyorum.',
@@ -73,7 +73,7 @@ export const semihMeta = (lang: Lang) => {
     description: c.desc,
     alternates: {
       canonical: url,
-      languages: { en: BASE + '/semih-seloni/', tr: BASE + '/semih-seloni/tr/', 'x-default': BASE + '/semih-seloni/' },
+      languages: { en: BASE + '/semihseloni', tr: BASE + '/semihseloni/tr', 'x-default': BASE + '/semihseloni' },
     },
     openGraph: { title, description: c.desc, url, type: 'profile' as const, siteName: 'Konfeks Tekstil' },
   }
@@ -112,7 +112,7 @@ export default function SemihPage({ lang }: { lang: Lang }) {
     '@type': 'Person',
     '@id': ID,
     name: 'Semih Seloni',
-    url: BASE + '/semih-seloni/',
+    url: BASE + '/semihseloni',
     description: c.desc,
     jobTitle: 'Owner',
     email: 'semih@konfeks.net',
