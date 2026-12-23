@@ -12,7 +12,7 @@ const copy = {
     lead: 'Operator and brand builder. I run an apparel manufacturing and export business across four sourcing origins, and I build clothing brands, for others and for myself.',
     aboutH: 'About',
     about: [
-      'I started on the production side of fashion and have stayed close to it. Today I own Konfeks, an Istanbul apparel manufacturer and exporter with about 27 years of history, and I run it hands-on: private label knitwear, woven garments, sportswear and activewear for brands and retailers.',
+      'I started on the production side of fashion and have stayed close to it. Today I own Konfeks, an Istanbul apparel manufacturer and exporter with about 27 years of history, and I run it hands-on: private label circular knits, woven garments, sportswear and activewear for brands and retailers.',
       'My view is that most sourcing problems are origin and structure problems, not price problems. A style that fails at one minimum order quantity works at another, and the right country changes with volume, fabric and lead time. So I put every origin on the table (Türkiye, Uzbekistan, China, Bangladesh) and let the brief decide, backed by audited partner factories (SEDEX or amfori BSCI, OEKO-TEX).',
       'I also build brands. MSSNG Pieces, my own label, is a working proof of the idea that detail and restraint beat loud logos. What I learn there goes straight back into how I help other founders and creators launch.',
     ],
@@ -24,7 +24,7 @@ const copy = {
     ],
     workH: 'Ventures',
     cards: [
-      { n: 'Konfeks', k: 'Apparel manufacturing and export', d: 'Private label knitwear, woven garments, sportswear and activewear, with sourcing in Türkiye, Uzbekistan, China and Bangladesh. About 27 years of history.', u: 'https://www.konfeks.net/', t: 'konfeks.net' },
+      { n: 'Konfeks', k: 'Apparel manufacturing and export', d: 'Private label circular knits, woven garments, sportswear and activewear, with sourcing in Türkiye, Uzbekistan, China and Bangladesh. About 27 years of history.', u: 'https://www.konfeks.net/', t: 'konfeks.net' },
       { n: 'MSSNG Pieces', k: 'Clothing brand', d: 'Clothes + Culture. A premium label with a contrast-stitch signature on every piece, made in small series.', u: 'https://mssng-pieces.com/', t: 'mssng-pieces.com' },
       { n: 'Cherry Pick', k: 'Creator brand agency', d: 'With my co-founder Ariel Cozocaru, we help influencers and creators launch clothing brands under their own name: design, production and shipping handled for them.', u: 'https://cherrypickagency.com/', t: 'cherrypickagency.com' },
     ],
@@ -35,38 +35,38 @@ const copy = {
   tr: {
     path: '/semih-seloni/tr/',
     alt: { label: 'English', href: '/semih-seloni/', lang: 'en' },
-    desc: "Semih Seloni, İstanbul merkezli girişimci. Yaklaşık 27 yıllık geçmişi olan hazır giyim üreticisi ve ihracatçısı Konfeks'in sahibi ve MSSNG Pieces giyim markasının kurucusu.",
+    desc: "Semih Seloni, İstanbul merkezli girişimci ve danışman. Yaklaşık 27 yıllık hazır giyim üreticisi ve ihracatçısı Konfeks'in sahibi. MSSNG Pieces ve Cherry Pick ile giyim markaları kuruyor.",
     eyebrow: 'İstanbul',
-    lead: 'Operatör ve marka kurucusu. Dört tedarik ülkesinde hazır giyim üretimi ve ihracatı yönetiyor, başkaları için ve kendim için giyim markaları kuruyorum.',
-    aboutH: 'Hakkında',
+    lead: 'Hazır giyim üreticisi ve marka kurucusuyum. Dört ülkede üretim yaptırıp ihraç ediyorum. Hem müşterilerim için hem de kendim için giyim markaları kuruyorum.',
+    aboutH: 'Hakkımda',
     about: [
-      "Moda sektörüne üretim tarafından girdim ve ondan hiç uzaklaşmadım. Bugün yaklaşık 27 yıllık geçmişi olan İstanbul merkezli hazır giyim üreticisi ve ihracatçısı Konfeks'in sahibiyim ve işin başındayım: markalar ve perakendeciler için özel etiketli triko, dokuma, spor ve aktif giyim.",
-      "Bana göre tedarik sorunlarının çoğu fiyat değil, ülke ve yapı sorunudur. Bir modelin tutmadığı minimum adette başka bir adette tutar; doğru ülke hacme, kumaşa ve termine göre değişir. Bu yüzden tüm seçenekleri (Türkiye, Özbekistan, Çin, Bangladeş) masaya koyuyor, kararı brief'e bırakıyorum. Arkada denetimli ortak fabrikalar var (SEDEX veya amfori BSCI, OEKO-TEX).",
-      "Aynı zamanda marka kuruyorum. Kendi markam MSSNG Pieces, detay ve sadeliğin gürültülü logolardan daha güçlü olduğu fikrinin canlı kanıtı. Orada öğrendiklerim, diğer kurucu ve içerik üreticilerinin lansmanına nasıl yardım ettiğime doğrudan yansıyor.",
+      "Moda sektörüne üretimden başladım, üretimden hiç kopmadım. Bugün, yaklaşık 27 yıllık geçmişi olan İstanbul merkezli hazır giyim üreticisi ve ihracatçısı Konfeks'in sahibiyim ve işi bizzat yönetiyorum. Markalar ve perakendeciler için private label örme, dokuma, spor giyim ve activewear üretiyoruz.",
+      "Bence tedarikteki sorunların çoğu fiyattan değil, yanlış ülke ve yanlış kurgudan çıkar. Bir minimum adette yapılamayan model, başka bir adette yapılabilir. Doğru ülke de adede, kumaşa ve termine göre değişir. Bu yüzden Türkiye, Özbekistan, Çin ve Bangladeş'i birlikte değerlendiriyor, kararı işin ihtiyacına göre veriyorum. Denetimden geçmiş partner fabrikalarla çalışıyoruz (SEDEX veya amfori BSCI, OEKO-TEX).",
+      "Marka da kuruyorum. Kendi markam MSSNG Pieces, detayın ve sadeliğin büyük logolardan daha güçlü olduğu fikrini hayata geçirdiğim yer. Orada öğrendiklerimi, markasını kurmak isteyen girişimcilere ve içerik üreticilerine destek olurken kullanıyorum.",
     ],
     doH: 'Ne yapıyorum',
     does: [
-      { t: 'Üretim ve tedarik', d: "Brief'ten teslimata özel etiketli üretim ve sezon içi tedarik; İstanbul'da tek sorumlu muhatap ve ekonomi değiştikçe programı ülkeler arasında taşıyabilme esnekliği." },
-      { t: 'Marka kurma', d: 'Ciddi biçimde marka kurmak isteyen herkes için ve kendi hesabıma giyim markaları kuruyorum. Konsept, koleksiyon yapısı, numune, üretim ve sevkiyat; tek parça kesilmeden önce gerçekçi minimumlar ve birim ekonomisi netleşir.' },
-      { t: 'Danışmanlık', d: 'Tedarik stratejisi, ülke ve tedarikçi seçimi, fabrika uyumluluğu ve yeni giyim markaları için pazara çıkış. Üretim riskini bizzat taşıyan birinden pratik tavsiye.' },
+      { t: 'Üretim ve tedarik', d: "Brief'ten teslimata private label üretim ve sezon içi tedarik. İstanbul'da işin tamamından sorumlu tek bir muhatabınız olur. Maliyetler ve koşullar değiştiğinde üretimi başka bir ülkeye kaydırabiliriz." },
+      { t: 'Marka kurma', d: 'Marka kurmayı ciddi olarak düşünen herkes için ve kendim için giyim markaları kuruyorum. Konsept, koleksiyon yapısı, numune, üretim ve sevkiyat. Gerçekçi minimum adetler ve parça başı maliyet ile kârlılık, kesime girmeden önce netleşir.' },
+      { t: 'Danışmanlık', d: 'Tedarik stratejisi, ülke ve tedarikçi seçimi, fabrikaların denetim ve sertifika uygunluğu, yeni giyim markalarının pazara çıkışı. Üretim riskini bizzat taşıyan birinden pratik tavsiye.' },
     ],
-    workH: 'Girişimler',
+    workH: 'Girişimlerim',
     cards: [
-      { n: 'Konfeks', k: 'Hazır giyim üretimi ve ihracat', d: "Triko, dokuma, spor ve aktif giyimde özel etiketli üretim; Türkiye, Özbekistan, Çin ve Bangladeş'te tedarik. Yaklaşık 27 yıllık geçmiş.", u: 'https://www.konfeks.net/', t: 'konfeks.net' },
-      { n: 'MSSNG Pieces', k: 'Giyim markası', d: 'Clothes + Culture. Her parçada kontrast karyoka dikiş imzası olan, küçük seriler halinde üretilen premium bir marka.', u: 'https://mssng-pieces.com/', t: 'mssng-pieces.com' },
-      { n: 'Cherry Pick', k: 'Yaratıcı markası ajansı', d: 'Ortağım Ariel Cozocaru ile influencer ve içerik üreticilerinin kendi adlarıyla giyim markası kurmasına yardım ediyoruz: tasarım, üretim ve sevkiyat bizde.', u: 'https://cherrypickagency.com/', t: 'cherrypickagency.com' },
+      { n: 'Konfeks', k: 'Hazır giyim üretimi ve ihracatı', d: "Private label örme, dokuma, spor giyim ve activewear. Türkiye, Özbekistan, Çin ve Bangladeş'ten tedarik. Yaklaşık 27 yıllık geçmiş.", u: 'https://www.konfeks.net/', t: 'konfeks.net' },
+      { n: 'MSSNG Pieces', k: 'Giyim markası', d: 'Clothes + Culture. Her parçasında kontrast dikiş imzası olan, küçük seriler halinde üretilen premium bir marka.', u: 'https://mssng-pieces.com/', t: 'mssng-pieces.com' },
+      { n: 'Cherry Pick', k: 'İçerik üreticileri için marka ajansı', d: 'Kurucu ortağım Ariel Cozocaru ile birlikte, influencer ve içerik üreticilerinin kendi adlarıyla giyim markası kurmasına yardımcı oluyoruz. Tasarımı, üretimi ve sevkiyatı biz üstleniyoruz.', u: 'https://cherrypickagency.com/', t: 'cherrypickagency.com' },
     ],
-    moreH: 'Diğer',
+    moreH: 'Diğer bağlantılar',
     contactH: 'İletişim',
-    contact: 'Üretim, marka kurma, danışmanlık veya ortaklık için bana ulaşın:',
+    contact: 'Üretim, marka kurma, danışmanlık veya iş ortaklığı için bana yazın:',
   },
 } as const
 
 export const semihMeta = (lang: Lang) => {
   const c = copy[lang]
   const title = lang === 'en'
-    ? 'Semih Seloni — Founder of Konfeks and MSSNG Pieces | Istanbul'
-    : 'Semih Seloni — Konfeks ve MSSNG Pieces kurucusu | İstanbul'
+    ? 'Semih Seloni | Owner of Konfeks, Founder of MSSNG Pieces | Istanbul'
+    : 'Semih Seloni | Konfeks sahibi, MSSNG Pieces kurucusu | İstanbul'
   const url = BASE + c.path
   return {
     title,
@@ -114,13 +114,13 @@ export default function SemihPage({ lang }: { lang: Lang }) {
     name: 'Semih Seloni',
     url: BASE + '/semih-seloni/',
     description: c.desc,
-    jobTitle: 'Founder and owner',
+    jobTitle: 'Owner',
     email: 'semih@konfeks.net',
     homeLocation: { '@type': 'Place', name: 'Istanbul, Türkiye' },
     worksFor: { '@id': BASE + '/#org' },
-    owns: { '@id': 'https://mssng-pieces.com/#org' },
+    owns: [{ '@id': BASE + '/#org' }, { '@id': 'https://mssng-pieces.com/#org' }],
     image: BASE + '/images/semih-seloni.webp',
-    knowsAbout: ['Apparel manufacturing', 'Knitwear', 'Sportswear', 'Activewear', 'Private label clothing', 'Garment sourcing'],
+    knowsAbout: ['Apparel manufacturing', 'Circular knit garments', 'Sportswear', 'Activewear', 'Private label clothing', 'Garment sourcing'],
     sameAs: ['https://www.linkedin.com/in/semih-seloni-65225433'],
   }
   const profile = {
@@ -131,7 +131,7 @@ export default function SemihPage({ lang }: { lang: Lang }) {
     mainEntity: { '@id': ID },
   }
   return (
-    <div className="sp">
+    <div className="sp" lang={lang}>
       <style dangerouslySetInnerHTML={{ __html: css }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profile) }} />
@@ -147,7 +147,7 @@ export default function SemihPage({ lang }: { lang: Lang }) {
             <p className="lead">{c.lead}</p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="portrait" src="/images/semih-seloni.webp" width={720} height={960} alt="Portrait of Semih Seloni" />
+          <img className="portrait" src="/images/semih-seloni.webp" width={720} height={960} alt={lang === 'tr' ? 'Semih Seloni portresi' : 'Portrait of Semih Seloni'} />
         </div>
         <section>
           <h2>{c.aboutH}</h2>

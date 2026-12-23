@@ -26,7 +26,6 @@ const orgJsonLd = {
         addressCountry: 'TR',
       },
       brand: { '@id': 'https://mssng-pieces.com/#org' },
-      founder: { '@id': 'https://www.konfeks.net/semih-seloni/#semih' },
     },
     {
       '@type': 'Brand',
