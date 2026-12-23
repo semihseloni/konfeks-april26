@@ -9,7 +9,7 @@ const copy = {
     alt: { label: 'Türkçe', href: '/semih-seloni/tr/', lang: 'tr' },
     desc: 'Semih Seloni is an Istanbul-based founder and consultant. He owns Konfeks, an apparel manufacturer and exporter with about 27 years of history, and builds clothing brands including MSSNG Pieces and Cherry Pick.',
     eyebrow: 'Istanbul',
-    lead: 'Operator and brand builder. I run an apparel manufacturing and export business across four sourcing origins, and I build clothing brands, for others and for myself.',
+    lead: 'Apparel manufacturer and brand builder. I run a manufacturing and export business across four sourcing origins, and I build clothing brands, for others and for myself.',
     aboutH: 'About',
     about: [
       'I started on the production side of fashion and have stayed close to it. Today I own Konfeks, an Istanbul apparel manufacturer and exporter with about 27 years of history, and I run it hands-on: private label circular knits, woven garments, sportswear and activewear for brands and retailers.',
